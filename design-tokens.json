@@ -1,0 +1,264 @@
+{
+  "meta": {
+    "name": "iMaxN Design Tokens",
+    "version": "1.0.0",
+    "brand": "iMaxN",
+    "author": "Max Nüßler (@i_maxn)",
+    "description": "Complete design token library for the iMaxN personal brand"
+  },
+
+  "colors": {
+    "primary": {
+      "red": {
+        "value": "#E3000B",
+        "alt": "#E00A0D",
+        "raw": "#FF0000",
+        "usage": "Headlines, CTAs, grafische Akzente, Carousel-Hauptfarbe"
+      },
+      "black": {
+        "value": "#000000",
+        "usage": "Headlines, Body-Text, grafische Elemente, Hintergründe"
+      },
+      "white": {
+        "value": "#FFFFFF",
+        "usage": "Hintergründe, Text in dunklen Kreisen, Carousel-Background"
+      }
+    },
+    "accent": {
+      "salmon": {
+        "value": "#FD7575",
+        "usage": "Weiche Akzente, Hover-States"
+      },
+      "blue-light": {
+        "value": "#1F98E0",
+        "usage": "Sekundäre Hervorhebungen"
+      },
+      "blue-dark": {
+        "value": "#0D6194",
+        "usage": "Tiefere Blau-Akzente"
+      },
+      "lime": {
+        "value": "#E0DD1F",
+        "usage": "Energie, Kontrast-Akzente"
+      },
+      "burgundy": {
+        "value": "#941517",
+        "usage": "Dunkelrot, gesättigte Variante"
+      }
+    },
+    "neutral": {
+      "gray-light": {
+        "value": "#E7E6E7",
+        "alt": "#CFCFCF",
+        "usage": "Helle Trennflächen, Hintergründe"
+      },
+      "gray-mid": {
+        "value": "#A2A2A2",
+        "usage": "Sekundärtext, deaktivierte Zustände"
+      }
+    }
+  },
+
+  "typography": {
+    "brand-fonts": {
+      "title": {
+        "family": "KOBA",
+        "usage": "Haupttitel, Logo-Texte"
+      },
+      "subtitle": {
+        "family": "Salmond",
+        "weight": "Bold",
+        "size": "36pt",
+        "usage": "Untertitel, ergänzende Titelzeilen"
+      },
+      "body": {
+        "family": "Aloevera Display",
+        "weight": "Bold",
+        "usage": "Überschriften, Fließtext, allgemeine Texte"
+      }
+    },
+    "carousel-fonts": {
+      "headline": {
+        "family": "Bebas Neue",
+        "fallback": "Condensed Display Sans-Serif",
+        "weight": "Bold / Black",
+        "style": "Normal und Italic",
+        "case": "UPPERCASE",
+        "letter-spacing": "condensed",
+        "line-height": "0.9 - 1.0",
+        "size-min": "80px",
+        "size-max": "140px",
+        "colors": ["#E3000B", "#000000", "#FFFFFF"]
+      },
+      "subtitle": {
+        "family": "DM Sans",
+        "fallback": "Poppins",
+        "weight": "Regular / Medium",
+        "case": "Sentence case",
+        "letter-spacing": "normal",
+        "line-height": "1.3 - 1.5",
+        "size-min": "24px",
+        "size-max": "32px",
+        "colors": ["#E3000B", "#000000"]
+      },
+      "slide-counter": {
+        "family": "wie subtitle",
+        "weight": "Bold",
+        "size-min": "20px",
+        "size-max": "24px",
+        "colors": ["#000000", "#E3000B"],
+        "position": "top-right",
+        "margin-top": "40px",
+        "margin-right": "50px"
+      }
+    }
+  },
+
+  "canvas": {
+    "instagram-carousel": {
+      "width": 1080,
+      "height": 1350,
+      "aspect-ratio": "4:5",
+      "unit": "px",
+      "background": "#FFFFFF",
+      "slides": 8
+    }
+  },
+
+  "graphic-elements": {
+    "arrow": {
+      "type": "icon",
+      "direction": "left",
+      "color": "#000000",
+      "used-on-slides": [1]
+    },
+    "horizontal-line": {
+      "type": "line",
+      "orientation": "horizontal",
+      "colors": ["#000000", "#E3000B"],
+      "stroke-width-min": "4px",
+      "stroke-width-max": "6px",
+      "used-on-slides": [2, 4, 5, 6]
+    },
+    "vertical-line": {
+      "type": "line",
+      "orientation": "vertical",
+      "color": "#000000",
+      "stroke-width": "4px",
+      "position": "left",
+      "used-on-slides": [3]
+    },
+    "timeline-dot": {
+      "type": "dot-with-line",
+      "color": "#E3000B",
+      "dot-diameter": "16px",
+      "line-stroke": "4px",
+      "style": "dot at start or end of line",
+      "used-on-slides": [3, 4, 5]
+    },
+    "large-circle": {
+      "type": "filled-circle",
+      "color": "#000000",
+      "diameter": "450px",
+      "text-inside": true,
+      "text-color": "#FFFFFF",
+      "used-on-slides": [6]
+    },
+    "arc": {
+      "type": "arc-stroke",
+      "colors": ["#000000", "#E3000B"],
+      "stroke-width-min": "20px",
+      "stroke-width-max": "30px",
+      "style": "extends beyond slide edge",
+      "used-on-slides": [6, 7]
+    },
+    "click-icon-circle": {
+      "type": "icon-in-circle",
+      "circle-color": "#E3000B",
+      "icon-color": "#000000",
+      "purpose": "CTA / Engagement-Trigger",
+      "used-on-slides": [7]
+    },
+    "instagram-ui-mock": {
+      "type": "icon-group",
+      "icons": ["heart", "comment", "share", "bookmark"],
+      "color": "#000000",
+      "bookmark-color": "#E3000B",
+      "position": "bottom",
+      "used-on-slides": [8]
+    },
+    "brand-logo": {
+      "type": "logo",
+      "shape": "circle",
+      "colors": ["#E3000B", "#000000", "#FFFFFF"],
+      "handle": "@i_maxn",
+      "used-on-slides": [8]
+    }
+  },
+
+  "spacing": {
+    "slide-margin-outer": "40px",
+    "slide-counter-margin-top": "40px",
+    "slide-counter-margin-right": "50px"
+  },
+
+  "design-principles": {
+    "whitespace": "Großzügig — Slides wirken luftig und nicht überladen",
+    "hierarchy": "Massive Headlines dominieren, Subtitles ergänzen dezent",
+    "color-usage": "Rot für Aufmerksamkeit und Emotion, Schwarz für Information und Struktur",
+    "graphic-style": "Geometrisch, minimalistisch — Linien, Kreise, Bögen. Keine Fotos, keine Illustrationen",
+    "contrast": "Wechsel zwischen extrem Bold/Condensed Headlines und leichtem Body-Text",
+    "progression": "Laut/aufmerksamkeitsstark (Slide 1) → Informativ/ruhig (Slides 4–5) → CTA (Slides 7–8)"
+  },
+
+  "slide-layouts": {
+    "1-hook": {
+      "type": "Hook / Attention Grabber",
+      "headline-color": "#E3000B",
+      "headline-style": "italic",
+      "headline-alignment": "left",
+      "graphic": "Pfeil rechts"
+    },
+    "2-content": {
+      "type": "Content mit Subtitle",
+      "headline-color": "#000000",
+      "subtitle-color": "#E3000B",
+      "headline-alignment": "right-center",
+      "graphic": "Horizontale schwarze Linie links"
+    },
+    "3-transition": {
+      "type": "Übergang mit zwei Headlines",
+      "headline-1-color": "#E3000B",
+      "headline-2-color": "#000000",
+      "graphic": "Vertikale Linie links + Timeline-Dot rechts-unten"
+    },
+    "4-info": {
+      "type": "Info, minimalistisch",
+      "text-color": "#000000",
+      "text-position": "oberes Drittel",
+      "graphic": "Diagonale rote Linie + Dot + schwarze Linie links"
+    },
+    "5-info": {
+      "type": "Info, minimalistisch",
+      "text-color": "#000000",
+      "text-position": "Mitte-links",
+      "graphic": "Roter Dot + horizontale Linie nach rechts"
+    },
+    "6-date-highlight": {
+      "type": "Datum / Uhrzeit Highlight",
+      "layout": "Zentrierter großer schwarzer Kreis mit weißem Text",
+      "graphic": "Schwarze Bögen/Arcs + horizontale Linie links",
+      "counter-color": "#E3000B"
+    },
+    "7-cta": {
+      "type": "Call-to-Action",
+      "headline-color": "#000000",
+      "headline-position": "links-unten",
+      "graphic": "Großer roter Arc + rote Klick-Buttons rechts"
+    },
+    "8-outro": {
+      "type": "Outro / Brand Slide",
+      "content": "iMaxN-Logo + @i_maxn + Instagram-UI-Mock"
+    }
+  }
+}
